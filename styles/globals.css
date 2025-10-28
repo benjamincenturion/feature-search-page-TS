@@ -1,0 +1,12 @@
+:root{
+  --skyblue: oklch(80.74% 0.134 220.62);
+  --white: oklch(1 0 0);
+  --black: oklch(0 0 0);
+  --yellow: #FFD60A;
+  --yellowHover: #F2C400;
+  --ink: #111111;
+}
+html, body { margin:0; padding:0; background: var(--skyblue); }
+* { box-sizing: border-box; }
+body { font-family: Geist, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Noto Sans', Helvetica, Arial, sans-serif; }
+button { font: inherit; }
